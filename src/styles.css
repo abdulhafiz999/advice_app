@@ -1,0 +1,20 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.body-bg {
+  background-color: aqua;
+  height: 100vh;
+  width: 100wv;
+  display: flex;
+  justify-content: center;
+  align-items: coloumn;
+  flex-direction: coloumn;
+}
+
+.advice {
+  font-weight: 700;
+  font-size: 24px;
+  font-style: obli;
+}
